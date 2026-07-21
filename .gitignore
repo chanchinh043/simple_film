@@ -1,0 +1,19 @@
+# Blender backup files
+*.blend1
+*.blend2
+*.blend3
+
+# Render output (thường nặng, không nên lên git)
+renders/
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (tuỳ chọn, có thể giữ lại nếu muốn share settings)
+.vscode/
